@@ -1,6 +1,6 @@
 # Hi 👋, I'm Singam Rishikesh
 
-🎓 Computer Science student 
+🎓  Diploma student in Computer Science
 💻 Interested in AI, Web Development & Software Development  
 📍 From Hyderabad, India  
 
